@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+ <!-- Работа с HTML -->
+  <h1>Hello World</h1>
+  <h2>CatPhotoApp</h2>
+  <main>
+  <p>Click here to view more <a href="#" target="_blank">cat photos.</a>
+  </p>
+<!---->
+  <a href="#" target="_blank">
+  <img src="https://fcc.im/fcc-relaxing-cat" alt="">
+  </a>
+  <h3>Cat Lists</h3>
+  <div class="lists">
+    <p>Things cats <em>love:</em></p>
+    <ul>
+      <li>cat nip</li>
+      <li>laser pointers</li>
+      <li>lasagna</li>
+    </ul>
+    <p>Things cats <strong>hate:</strong></p>
+    <ol>
+      <li>flea treatments</li>
+      <li>thunder</li>
+      <li>other cats</li>
+    </ol>
+  </div>
+  <form action="/submit-cat-photo">
+    <label for="indoor"><input id="indoor" checked type="radio" name="indoor-outdoor">
+       indoor </label><br>
+    <label for="outdoor"><input id="outdoor" type="radio" name="indoor-outdoor"> 
+      outdoor </label><br>
+      <label for="loving"><input type="checkbox" checked name="personality" id="loving">
+        loving</label> <br>
+        <label for="lazy"><input type="checkbox" name="personality" id="lazy">
+        lazy</label><br>
+        <label for="energetic"><input type="checkbox" name="personality" id="energetic">
+        energetic</label> <br>
+    <input type="text" placeholder="cat photo URL" required> <br>
+    <button type="submit">Submit</button>
+  </form>
+</main>
+<footer>
+  <p>No Copyright - <a href="#"> <small>freeCodeCamp.org</small> </a></p>
+</footer>
+</body>
+</html>
